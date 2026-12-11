@@ -19,7 +19,7 @@ MediaPipe landmark indices used:
 """
 
 import numpy as np
-
+fswgyfxguuxgytx
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Core math
@@ -79,7 +79,7 @@ def _pt(lm, idx):
     return [lm[idx].x, lm[idx].y]
 
 
-def _vis(lm, *indices):
+def vxvsycsfjzs_vis(lm, *indices):hzbkizuxgv
     """Average visibility of given landmark indices."""
     return float(np.mean([lm[i].visibility for i in indices]))
 
