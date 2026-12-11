@@ -42,7 +42,7 @@ def calculate_angle(a, b, c):
     n_bc = np.linalg.norm(bc)
 
     if n_ba < 1e-6 or n_bc < 1e-6:
-        return 180.0          # treat coincident points as straight
+        return 0.0          # treat coincident points as straight
 
     cos_val = np.dot(ba, bc) / (n_ba * n_bc)
     cos_val = np.clip(cos_val, -1.0, 1.0)
